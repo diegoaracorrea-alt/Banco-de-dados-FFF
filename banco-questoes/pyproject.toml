@@ -1,0 +1,31 @@
+[project]
+name = "banco-questoes"
+version = "0.1.0"
+description = "Pipeline de coleta, extração, estruturação e classificação de questões de vestibulares"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+  "pymupdf>=1.24",
+  "pydantic>=2.6",
+  "pyyaml>=6",
+  "psycopg[binary]>=3.1",
+]
+
+[project.optional-dependencies]
+ia = ["anthropic", "google-genai"]
+ocr = ["pytesseract"]
+fila = ["dramatiq[redis]"]
+dev = ["pytest"]
+
+[project.scripts]
+bq = "bq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bq = ["classify/taxonomia.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

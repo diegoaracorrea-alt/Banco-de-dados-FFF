@@ -1,0 +1,65 @@
+# Taxonomia v0.1 — base: objetos de conhecimento da Matriz de Referência do ENEM e BNCC (Ensino Médio).
+# Estrutura: area > disciplina > assunto > [subassuntos]. Expandir com conteúdos programáticos das bancas.
+taxonomia:
+  matematica:
+    matematica:
+      aritmetica: [razao_e_proporcao, porcentagem, regra_de_tres, juros, multiplos_e_divisores, notacao_cientifica]
+      algebra: [equacoes_1o_grau, equacoes_2o_grau, sistemas_lineares, inequacoes, polinomios, numeros_complexos, matrizes_e_determinantes]
+      funcoes: [funcao_afim, funcao_quadratica, funcao_exponencial, funcao_logaritmica, funcoes_trigonometricas, leitura_de_graficos]
+      sequencias: [progressao_aritmetica, progressao_geometrica]
+      geometria_plana: [areas, perimetros, semelhanca, teorema_de_pitagoras, circunferencia, poligonos]
+      geometria_espacial: [prismas, piramides, cilindros, cones, esferas, volumes, planificacoes]
+      geometria_analitica: [ponto_e_reta, circunferencia_analitica, conicas]
+      trigonometria: [triangulo_retangulo, lei_dos_senos_e_cossenos, ciclo_trigonometrico]
+      estatistica: [media_moda_mediana, dispersao, leitura_de_tabelas_e_graficos]
+      probabilidade_e_combinatoria: [principio_fundamental_da_contagem, permutacoes, combinacoes, probabilidade]
+      grandezas_e_medidas: [escalas, conversao_de_unidades, velocidade_e_vazao]
+  ciencias_da_natureza:
+    fisica:
+      mecanica: [cinematica, dinamica, trabalho_e_energia, quantidade_de_movimento, gravitacao, estatica, hidrostatica]
+      termologia: [calorimetria, termodinamica, dilatacao, mudancas_de_estado]
+      ondulatoria: [ondas, acustica]
+      optica: [reflexao, refracao, lentes_e_espelhos]
+      eletricidade: [eletrostatica, circuitos, potencia_e_consumo, eletromagnetismo]
+      fisica_moderna: [efeito_fotoeletrico, radioatividade, relatividade]
+    quimica:
+      quimica_geral: [atomistica, tabela_periodica, ligacoes_quimicas, funcoes_inorganicas, reacoes_quimicas]
+      fisico_quimica: [estequiometria, solucoes, termoquimica, cinetica, equilibrio_quimico, eletroquimica, propriedades_coligativas, ph_e_poh]
+      quimica_organica: [funcoes_organicas, isomeria, reacoes_organicas, polimeros]
+      quimica_ambiental: [ciclos_biogeoquimicos, poluicao, tratamento_de_agua]
+    biologia:
+      citologia: [membrana_e_transporte, organelas, divisao_celular, metabolismo_energetico]
+      genetica: [leis_de_mendel, heranca_ligada_ao_sexo, biotecnologia, acidos_nucleicos]
+      evolucao: [teorias_evolutivas, especiacao]
+      ecologia: [cadeias_e_teias, relacoes_ecologicas, biomas, impactos_ambientais]
+      fisiologia_humana: [sistemas_do_corpo, imunologia, hormonios]
+      seres_vivos: [virus_e_bacterias, protistas_e_fungos, plantas, animais]
+      saude: [doencas_infecciosas, saude_publica, vacinas]
+  ciencias_humanas:
+    historia:
+      historia_do_brasil: [brasil_colonia, imperio, republica_velha, era_vargas, ditadura_militar, redemocratizacao]
+      historia_geral: [antiguidade, idade_media, idade_moderna, revolucoes, guerras_mundiais, guerra_fria]
+      cultura_e_patrimonio: [povos_indigenas, cultura_afro_brasileira, memoria_e_patrimonio]
+    geografia:
+      geografia_fisica: [clima, relevo, hidrografia, vegetacao, cartografia]
+      geografia_humana: [populacao, urbanizacao, agropecuaria, industria, globalizacao, geopolitica]
+      geografia_ambiental: [questoes_ambientais, recursos_naturais, matriz_energetica]
+    filosofia:
+      filosofia: [antiga, moderna, contemporanea, etica, politica, epistemologia]
+    sociologia:
+      sociologia: [classicos, trabalho, movimentos_sociais, cidadania_e_direitos, cultura_e_identidade]
+  linguagens:
+    lingua_portuguesa:
+      interpretacao: [compreensao_textual, inferencia, intertextualidade, generos_textuais]
+      gramatica: [morfologia, sintaxe, semantica, coesao_e_coerencia, variacao_linguistica]
+    literatura:
+      literatura: [escolas_literarias, analise_de_obras, poesia, prosa]
+    lingua_estrangeira:
+      ingles: [compreensao_textual]
+      espanhol: [compreensao_textual]
+    artes:
+      artes: [artes_visuais, musica, danca_e_teatro, arte_contemporanea]
+    educacao_fisica:
+      educacao_fisica: [praticas_corporais, saude_e_qualidade_de_vida]
+    tecnologias_da_comunicacao:
+      tecnologias_da_comunicacao: [midias_digitais, linguagem_publicitaria]
