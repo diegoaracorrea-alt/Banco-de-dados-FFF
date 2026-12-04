@@ -1,0 +1,297 @@
+[
+ {
+  "ano": 2005,
+  "versao": "V",
+  "questoes": 94,
+  "esperado": 100,
+  "gabarito": 100,
+  "validadas": 77,
+  "revisao": 8,
+  "pendentes": 9,
+  "com_midia": 34,
+  "faltando": [
+   33,
+   35,
+   37,
+   38,
+   45,
+   47
+  ]
+ },
+ {
+  "ano": 2006,
+  "versao": "V",
+  "questoes": 0,
+  "esperado": 100,
+  "gabarito": 100,
+  "validadas": 0,
+  "revisao": 0,
+  "pendentes": 0,
+  "com_midia": 0,
+  "faltando": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "ano": 2007,
+  "versao": "V",
+  "questoes": 89,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 72,
+  "revisao": 8,
+  "pendentes": 9,
+  "com_midia": 35,
+  "faltando": [
+   26
+  ]
+ },
+ {
+  "ano": 2008,
+  "versao": "V",
+  "questoes": 88,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 69,
+  "revisao": 10,
+  "pendentes": 9,
+  "com_midia": 29,
+  "faltando": [
+   62,
+   67
+  ]
+ },
+ {
+  "ano": 2009,
+  "versao": "V",
+  "questoes": 89,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 74,
+  "revisao": 10,
+  "pendentes": 5,
+  "com_midia": 25,
+  "faltando": [
+   79
+  ]
+ },
+ {
+  "ano": 2010,
+  "versao": "V",
+  "questoes": 87,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 65,
+  "revisao": 14,
+  "pendentes": 8,
+  "com_midia": 17,
+  "faltando": [
+   8,
+   43,
+   73
+  ]
+ },
+ {
+  "ano": 2011,
+  "versao": "V",
+  "questoes": 88,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 67,
+  "revisao": 16,
+  "pendentes": 5,
+  "com_midia": 34,
+  "faltando": [
+   23,
+   47
+  ]
+ },
+ {
+  "ano": 2012,
+  "versao": "V",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 74,
+  "revisao": 10,
+  "pendentes": 6,
+  "com_midia": 25,
+  "faltando": []
+ },
+ {
+  "ano": 2013,
+  "versao": "V",
+  "questoes": 82,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 68,
+  "revisao": 11,
+  "pendentes": 3,
+  "com_midia": 34,
+  "faltando": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   64
+  ]
+ },
+ {
+  "ano": 2014,
+  "versao": "V",
+  "questoes": 89,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 65,
+  "revisao": 14,
+  "pendentes": 10,
+  "com_midia": 33,
+  "faltando": [
+   54
+  ]
+ },
+ {
+  "ano": 2015,
+  "versao": "V",
+  "questoes": 89,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 56,
+  "revisao": 17,
+  "pendentes": 16,
+  "com_midia": 32,
+  "faltando": [
+   12
+  ]
+ },
+ {
+  "ano": 2016,
+  "versao": "V",
+  "questoes": 89,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 22,
+  "revisao": 57,
+  "pendentes": 10,
+  "com_midia": 35,
+  "faltando": [
+   83
+  ]
+ },
+ {
+  "ano": 2017,
+  "versao": "V",
+  "questoes": 86,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 23,
+  "revisao": 62,
+  "pendentes": 1,
+  "com_midia": 40,
+  "faltando": [
+   6,
+   7,
+   29,
+   45
+  ]
+ },
+ {
+  "ano": 2018,
+  "versao": "V",
+  "questoes": 8,
+  "esperado": 90,
+  "gabarito": 0,
+  "validadas": 0,
+  "revisao": 8,
+  "pendentes": 0,
+  "com_midia": 2,
+  "faltando": [
+   6,
+   7,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ {
+  "ano": 2020,
+  "versao": "V",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 75,
+  "revisao": 11,
+  "pendentes": 4,
+  "com_midia": 36,
+  "faltando": []
+ },
+ {
+  "ano": 2023,
+  "versao": "K",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 73,
+  "revisao": 7,
+  "pendentes": 10,
+  "com_midia": 44,
+  "faltando": []
+ },
+ {
+  "ano": 2024,
+  "versao": "K",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 74,
+  "revisao": 8,
+  "pendentes": 8,
+  "com_midia": 47,
+  "faltando": []
+ },
+ {
+  "ano": 2025,
+  "versao": "V1",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 78,
+  "revisao": 11,
+  "pendentes": 1,
+  "com_midia": 42,
+  "faltando": []
+ },
+ {
+  "ano": 2026,
+  "versao": "V1",
+  "questoes": 90,
+  "esperado": 90,
+  "gabarito": 90,
+  "validadas": 76,
+  "revisao": 6,
+  "pendentes": 8,
+  "com_midia": 36,
+  "faltando": []
+ }
+]
