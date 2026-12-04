@@ -1,0 +1,163 @@
+# Catálogo de fontes — mapeamento inicial (04/12/2026)
+# status_integracao: implementado | parcial | mapeado | bloqueado | pendente_juridico
+# Toda URL listada aqui foi encontrada em pesquisa web em 04/12/2026.
+# "verificado_web" = página aberta com sucesso via busca/fetch; "nao_verificado" = citada por terceiros.
+
+fontes:
+  - id: inep_enem
+    instituicao: "Inep — Exame Nacional do Ensino Médio"
+    banca: ENEM
+    url_indice: "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    url_ano: "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/{ano}"
+    host_arquivos: "download.inep.gov.br"
+    anos: "1998-2026"
+    documentos: [caderno_questoes, gabarito, ampliada, superampliada, ledor, libras, reaplicacao_ppl]
+    metodo_coleta: "HTML estático por ano (gov.br/Plone) + PDFs em download.inep.gov.br"
+    padrao_url_exemplo:
+      prova: "https://download.inep.gov.br/educacao_basica/enem/provas/2018/2018_PV_impresso_D1_CD1.pdf"
+      gabarito: "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2018/GAB_ENEM_2018_DIA_1_AZUL.pdf"
+    situacao_acesso: "coletado em 04/12/2026: 801 links catalogados, 112 PDFs baixados (2009–2025, regular + reaplicação/PPL)"
+    observacao_tecnica: "download.inep.gov.br não envia o certificado intermediário RNP ICPEdu GR46 (GlobalSign); config/certs/ traz o intermediário oficial"
+    licenca_declarada: "Rodapé do portal gov.br: CC BY-ND 3.0 (conteúdo do site)"
+    restricoes: >
+      CC BY-ND proíbe obras derivadas: reestruturar/recortar questões pode ser considerado derivação.
+      Os cadernos também contêm textos, imagens e charges de terceiros com direitos próprios.
+      Exige parecer jurídico antes de redistribuir. Coletar e armazenar para análise interna é o uso de menor risco.
+    status_integracao: implementado
+
+  - id: fuvest
+    instituicao: "USP — Fundação Universitária para o Vestibular"
+    banca: FUVEST
+    url_indice: "https://www.fuvest.br/acervo-vestibular-{ano}/"
+    host_arquivos: "www.fuvest.br/wp-content/uploads/"
+    anos: "1977-2027 (acervo)"
+    documentos: [prova_1fase, gabarito_1fase, prova_2fase_por_disciplina, notas_corte]
+    metodo_coleta: "Página de acervo por ano (WordPress) com links diretos"
+    padrao_url_exemplo:
+      prova: "https://www.fuvest.br/wp-content/uploads/fuvest_1999_prova_primeira_fase_dia_1.pdf"
+      gabarito: "https://www.fuvest.br/wp-content/uploads/fuvest_1999_1fase_gab_1.pdf"
+    situacao_acesso: "coletado em 04/12/2026: acervos 2005–2026, 1ª fase (uma versão por ano) + gabaritos"
+    lacunas: "2006 (PDF sem informação de negrito), 2018 (gabarito em imagem), 2019/2021/2022 (prova da 1ª fase não encontrada/baixada)"
+    licenca_declarada: "Nenhum aviso de licença na página do acervo"
+    restricoes: "Sem licença declarada = todos os direitos reservados por padrão. Pedir autorização formal."
+    status_integracao: implementado
+
+  - id: comvest_unicamp
+    instituicao: "Unicamp — Comvest"
+    banca: UNICAMP
+    url_indice: "https://www.comvest.unicamp.br/"
+    padrao_url_exemplo:
+      prova: "https://www.comvest.unicamp.br/vest2025/F1/f12025Q_Z.pdf"
+      prova_2fase: "https://www.comvest.unicamp.br/vest2025/F2/provas/2025F2CE.pdf"
+    anos: "edições anteriores no acervo; 2020-2027 com links citados por terceiros"
+    documentos: [prova_1fase_versoes, gabarito_por_versao, prova_2fase_por_area, respostas_esperadas, provas_comentadas]
+    metodo_coleta: "Padrão de URL por ano/fase; respeitar robots.txt"
+    situacao_acesso: "robots.txt do site (verificado em 04/12/2026) contém 'User-agent: * / Disallow: /' — coleta automática NÃO permitida"
+    licenca_declarada: "A Comvest mantém FAQ sobre reprodução de questões (não pôde ser lido automaticamente)"
+    restricoes: "Robots proíbe todo o site. Caminho: pedir autorização/arquivos à Comvest ou baixar manualmente e usar `bq registrar`."
+    status_integracao: bloqueado
+
+  - id: vunesp_unesp
+    instituicao: "Unesp — Fundação Vunesp"
+    banca: UNESP
+    url_indice: "https://www.vunesp.com.br/ (Editais e Documentos)"
+    anos: "a confirmar"
+    documentos: [caderno_questoes, gabarito]
+    metodo_coleta: "Portal da Vunesp; parte do material exige login de candidato"
+    situacao_acesso: nao_verificado
+    restricoes: "Conteúdo atrás de login não deve ser coletado. Verificar termos de uso."
+    status_integracao: mapeado
+
+  - id: uerj
+    instituicao: "UERJ — Vestibular Estadual"
+    banca: UERJ
+    url_indice: "https://www.vestibular.uerj.br/"
+    anos: "a confirmar (Exames de Qualificação + Discursivo)"
+    documentos: [exame_qualificacao, exame_discursivo, gabarito, padrao_respostas]
+    situacao_acesso: nao_verificado
+    status_integracao: mapeado
+
+  - id: ita
+    instituicao: "Instituto Tecnológico de Aeronáutica"
+    banca: ITA
+    url_indice: "https://www.vestibular.ita.br/"
+    documentos: [prova_1fase, prova_2fase, gabarito]
+    situacao_acesso: nao_verificado
+    restricoes: "Muitas fórmulas e figuras: exigirá rota VLM/OCR de fórmulas"
+    status_integracao: mapeado
+
+  - id: ime
+    instituicao: "Instituto Militar de Engenharia"
+    banca: IME
+    url_indice: "a localizar (site oficial do concurso de admissão)"
+    situacao_acesso: nao_verificado
+    status_integracao: pendente
+
+  - id: ufpr
+    instituicao: "UFPR — Núcleo de Concursos"
+    banca: UFPR
+    url_indice: "a localizar"
+    situacao_acesso: nao_verificado
+    status_integracao: pendente
+
+  - id: ufrgs
+    instituicao: "UFRGS — Coperse"
+    banca: UFRGS
+    url_indice: "https://www.ufrgs.br/coperse/concurso-vestibular-anteriores/"
+    anos: "páginas desde 1999; cadernos para download em várias edições"
+    documentos: [caderno_dia1, caderno_dia2, gabarito, provas_comentadas]
+    situacao_acesso: verificado_web
+    restricoes: >
+      A Coperse VENDE livros de provas comentadas e conjuntos de provas (alguns anos com download gratuito).
+      Indica valor comercial: pedir autorização antes de qualquer redistribuição.
+    status_integracao: mapeado
+
+  - id: ufmg
+    instituicao: "UFMG — Copeve"
+    banca: UFMG
+    url_indice: "https://backend.copeve.ufmg.br/uploads/ (ex.: Caderno_1_SERIADO_UFMG_2025_*.pdf)"
+    documentos: [caderno_seriado]
+    situacao_acesso: verificado_web
+    restricoes: "Nomes de arquivo com hash: depende de página-índice para descobrir links"
+    status_integracao: mapeado
+
+  - id: unb_cebraspe
+    instituicao: "UnB — Cebraspe (PAS e vestibular)"
+    banca: UNB
+    url_indice: "https://cdn.cebraspe.org.br/pas/arquivos/ (ex.: PAS1247_001_03.pdf)"
+    documentos: [caderno_pas_1_2_3, gabarito]
+    situacao_acesso: verificado_web
+    restricoes: "Formato Certo/Errado + tipos A/B/C/D: esquema próprio (tipo=certo_errado)"
+    status_integracao: mapeado
+
+  - id: unifesp
+    instituicao: "Unifesp"
+    banca: UNIFESP
+    url_indice: "a localizar (vestibular via Vunesp em anos anteriores; hoje majoritariamente Enem/Sisu)"
+    status_integracao: pendente
+
+  - id: puc
+    instituicao: "PUC (SP/RJ/PR/RS — vestibulares distintos)"
+    banca: PUC
+    url_indice: "ex.: PUC-SP via Nucvest (www.nucvest.com.br)"
+    status_integracao: pendente
+
+  - id: mackenzie
+    instituicao: "Universidade Presbiteriana Mackenzie"
+    banca: MACKENZIE
+    url_indice: "a localizar"
+    restricoes: "Instituição privada: assumir todos os direitos reservados"
+    status_integracao: pendente
+
+# Datasets abertos úteis para BENCHMARK (não como fonte de produção sem checar licença)
+datasets_referencia:
+  - nome: "maritaca-ai/enem (Hugging Face)"
+    conteudo: "Questões ENEM 2022–2024 em JSONL, com descrições de imagens do caderno ledor"
+    licenca: "apache-2.0 (do dataset; o conteúdo original continua sendo do Inep)"
+    uso: "gabarito de referência para medir segmentação e alternativas"
+  - nome: "ENEM Challenge (IME-USP)"
+    url: "https://www.ime.usp.br/~ddm/project/enem/"
+    conteudo: "ENEM 2009–2017 em XML, só texto"
+  - nome: "Zenodo 8301716"
+    url: "https://zenodo.org/records/8301716"
+    conteudo: "ENEM 2010–2022 extraído por scripts; código em github.com/wineone/tcc-matheus-lisboa"
